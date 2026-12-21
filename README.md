@@ -30,6 +30,6 @@ npm install
 npm run publish:static
 ```
 
-The contact form uses Netlify Forms. Configure a Netlify email notification for the `contact` form to send submissions to `gaffneyelaineart@gmail.com`.
+The contact form uses Netlify Forms. Configure a Netlify email notification for the `contact` form to send submissions to `elainegaffneyart@gmail.com`.
 
 A custom domain can be connected later in Netlify without changing the static source files.
