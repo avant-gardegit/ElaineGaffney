@@ -1,0 +1,7 @@
+[build]
+  command = "npm run publish:static"
+  publish = "dist"
+
+[dev]
+  framework = "#static"
+  publish = "."

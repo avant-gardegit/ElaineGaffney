@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin | Elaine Gaffney</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231c1a18'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/admin.css">
+</head>
+<body>
+<header><b>Elaine Gaffney</b> <span>Admin</span></header>
+<main>
+<div id="a-login">
+<h1>Sign in</h1>
+<p>Private page for the site owner. Enter the admin key you set in Apps Script (Project Settings, Script properties, <b>ADMIN_KEY</b>).</p>
+<form id="a-form" autocomplete="off"><label for="a-key">Admin key</label><input id="a-key" type="password" autocomplete="off" spellcheck="false" required><button class="btn2" id="a-go" type="submit">Open</button></form>
+</div>
+<p id="a-msg" role="status"></p>
+<div id="a-panel" hidden>
+<div class="top"><h1>Visitors and messages</h1><span><button type="button" class="btn2" id="a-refresh">Refresh</button> <button type="button" class="btn2 ghost" id="a-out-btn">Sign out</button></span></div>
+<p class="hint">Only people who pressed Accept are listed. Entries over 90 days old are removed automatically. Treat this page as confidential: it shows personal data.</p>
+<div id="a-out"></div>
+</div>
+</main>
+<script src="/assets/config.js"></script>
+<script src="/assets/landmap.js"></script>
+<script src="/assets/admin.js"></script>
+</body>
+</html>
