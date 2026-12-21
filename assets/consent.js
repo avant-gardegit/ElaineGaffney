@@ -65,7 +65,7 @@
       '<p>We would like to keep a log of visits to this site so we can see how many people use it. If you accept, we record your <b>IP address</b> and approximate location (country, city and a map position), the page you view, any personal link code you arrived with, the page that referred you, your browser and the time.</p>' +
       '<p>Entries are deleted after 90 days and are seen only by the site operator. If you decline, nothing is recorded and the site works exactly the same.</p>' +
       '</div>' +
-      '<p class="vlog-more"><a href="/privacy.html">Privacy notice</a> &middot; <a href="/cookies.html">Cookie policy</a></p>' +
+      '<p class="vlog-more"><a href="./privacy.html">Privacy notice</a> &middot; <a href="./cookies.html">Cookie policy</a></p>' +
       '<div class="vlog-btns">' +
       '<button type="button" class="vlog-btn" data-c="yes">Accept</button>' +
       '<button type="button" class="vlog-btn" data-c="no">Decline</button>' +
